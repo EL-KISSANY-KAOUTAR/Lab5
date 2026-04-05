@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="40dp"
+    android:background="#B8860B"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Bar d'onglets -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabbLayouttt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tabIndicatorFullWidth="false"
+        android:backgroundTint="#0D0D0D"
+        app:tabMode="fixed"/>
+
+    <!-- Conteneur de l'ffichage des fragments -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewerPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>
